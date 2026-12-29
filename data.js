@@ -44,7 +44,7 @@ const siteData = {
         {
             title: "Grand Sangeet Night",
             category: "Sangeet",
-            img: "images/sangeet1.jpg"
+            img: "images/sangeet1.JPG"
         },
         {
             title: "Floral Haldi Theme",
